@@ -1,2 +1,36 @@
-# DSA-Problems-Solutions
-A Collections of my C++ Solutions to Data Structures and Algorithms problems, covering fundamental concepts, advanced topics and coding interview preparations.
+# DSA Problems Solutions
+
+Welcome to my Data Structures and Algorithms journey!
+
+This repository contains my C++ solutions to various problems from LeetCode and other coding platforms.
+
+## What I'm Learning
+
+- Arrays
+- Strings
+- Searching and Sorting
+- Binary Search
+- Linked Lists
+- Stacks and Queues
+- Recursion and Backtracking
+- Trees and Binary Search Trees
+- Heaps
+- Graphs
+- Greedy Algorithms
+- Dynamic Programming
+- Tries
+- Segment Trees
+- Disjoint Sets
+
+## My Goals
+
+- Improve problem-solving skills.
+- Understand optimized approaches.
+- Master Data Structures and Algorithms.
+- Prepare for coding interviews and placements.
+
+## Language
+
+- C++
+
+Consistent practice. Continuous improvement. One problem at a time!
