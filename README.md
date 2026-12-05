@@ -21,6 +21,7 @@ This repository contains my C++ solutions to various problems from LeetCode and 
 - Tries
 - Segment Trees
 - Disjoint Sets
+- Bit Manipulation
 
 ## My Goals
 
