@@ -7,6 +7,10 @@ This repository contains my C++ solutions to various problems from LeetCode and 
 ## What I'm Learning
 
 - Arrays
+- Two Pointers
+- Sliding Window
+- Kadanes Algorithm
+- Prefix Sum
 - Strings
 - Searching and Sorting
 - Binary Search
