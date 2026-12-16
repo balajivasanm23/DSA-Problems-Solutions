@@ -7,6 +7,7 @@ This repository contains my C++ solutions to various problems from LeetCode and 
 ## What I'm Learning
 
 - Arrays
+- Matrix
 - Two Pointers
 - Sliding Window
 - Kadanes Algorithm
@@ -14,10 +15,12 @@ This repository contains my C++ solutions to various problems from LeetCode and 
 - Strings
 - Searching and Sorting
 - Binary Search
+- Binary Search Trees
+- Binary Trees
 - Linked Lists
-- Stacks and Queues
+- Stacks
+- Queues
 - Recursion and Backtracking
-- Trees and Binary Search Trees
 - Heaps
 - Graphs
 - Greedy Algorithms
