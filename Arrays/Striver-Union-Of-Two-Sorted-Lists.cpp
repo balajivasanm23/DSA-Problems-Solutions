@@ -35,7 +35,7 @@ public:
             }
         }
 
-        return union;
+        return intersection;
     }
 };
             
