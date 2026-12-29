@@ -12,6 +12,7 @@ public:
     
     void pop() {
         st.pop();
+        
     }
     
     int top() {
